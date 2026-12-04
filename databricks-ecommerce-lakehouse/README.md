@@ -117,8 +117,45 @@ Business analytics performed using SQL include:
 - Creating business-focused analytical datasets.
 - Writing SQL queries for business insights.
 
+
+## How to Run the Project
+
+### Prerequisites
+
+- Databricks Workspace
+- Apache Spark / PySpark
+- SQL
+- Unity Catalog access
+- GitHub account
+
+### Execution Steps
+
+1. Import the project notebooks into your Databricks workspace.
+2. Attach a suitable compute resource.
+3. Execute the notebooks in the following order:
+
+| Step | Notebook | Description |
+|---|---|---|
+| 1 | 01_Bronze_Ingestion | Ingest raw E-commerce data |
+| 2 | 02_Silver_Transformation | Clean and transform data |
+| 3 | 03_Gold_Aggregation | Generate business aggregations |
+| 4 | 04_Data_Quality | Validate data quality |
+| 5 | 05_SQL_Analytics | Perform SQL analytics |
+
+### Expected Results
+
+- Bronze, Silver, and Gold data layers.
+- Validated and transformed datasets.
+- Data quality validation results.
+- Sales analytics by city.
+- Business KPIs and revenue rankings.
+
+### Repository
+
+GitHub: https://github.com/Ronak-Gaikwad/data-engineering-projects
+
 ## Author
 
-Ronak Gaikwad
+Ronak S. Gaikwad
 
 Data Engineering | PySpark | SQL | Databricks | AWS
