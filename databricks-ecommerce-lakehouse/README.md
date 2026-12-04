@@ -18,6 +18,25 @@ The project follows the Medallion Architecture (Bronze, Silver, and Gold) to org
 
 ## Project Architecture
 
+The project follows the Medallion Architecture to process E-commerce data through Bronze, Silver, and Gold layers.
+
+```mermaid
+flowchart TD
+    A["E-commerce Raw Data"] --> B["Bronze Layer<br/>01_Bronze_Ingestion"]
+    B --> C["Silver Layer<br/>02_Silver_Transformation"]
+    C --> D["Gold Layer<br/>03_Gold_Aggregation"]
+    D --> E["SQL Analytics<br/>05_SQL_Analytics"]
+
+    F["Data Quality Validation<br/>04_Data_Quality"] -.-> C
+    F -.-> D
+
+    style B fill:#CD7F32,color:#fff
+    style C fill:#A7A9AC,color:#000
+    style D fill:#FFD700,color:#000
+    style E fill:#2563EB,color:#fff
+    style F fill:#16A34A,color:#fff
+```
+
 The project follows three layers:
 
 ### 1. Bronze Layer
