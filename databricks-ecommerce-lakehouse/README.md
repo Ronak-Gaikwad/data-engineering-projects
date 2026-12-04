@@ -37,6 +37,28 @@ flowchart TD
     style F fill:#16A34A,color:#fff
 ```
 
+
+## Project Screenshots
+
+### 1. Databricks Project Structure
+![Project Structure](screenshots/01_project_structure.png)
+
+### 2. Bronze Layer - Data Ingestion
+![Bronze Ingestion](screenshots/02_bronze_ingestion.png)
+
+### 3. Silver Layer - Data Transformation
+![Silver Transformation](screenshots/03_silver_transformation.png)
+
+### 4. Gold Layer - Business Aggregation
+![Gold Aggregation](screenshots/04_gold_aggregation.png)
+
+### 5. Data Quality Validation
+![Data Quality](screenshots/05_data_quality.png)
+
+### 6. SQL Analytics
+![SQL Analytics](screenshots/06_sql_analytics.png)
+
+
 The project follows three layers:
 
 ### 1. Bronze Layer
